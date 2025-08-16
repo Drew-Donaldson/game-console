@@ -1,0 +1,4 @@
+# Pirate Game Development in Java
+
+## Project Overview
+This repository contains a Java project developed as part of **Section 16: Mastering Mutability, Immutability, and the `final` Keyword in Java** from *The Java Masterclass 2025* by Tim Buchalka. The project implements a pirate-themed game, demonstrating the application of mutability, immutability, and the `final` keyword to manage game entities such as ships, treasures, and game state. The game showcases object-oriented programming principles, with a focus on designing immutable and mutable classes and using the `final` keyword to ensure constant references and prevent subclassing or method overriding.
